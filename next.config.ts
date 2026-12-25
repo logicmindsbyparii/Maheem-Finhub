@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Serve images directly: the Vercel image optimization quota returns 402 when used up.
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
